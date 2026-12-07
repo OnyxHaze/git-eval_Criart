@@ -2,12 +2,21 @@
 """Mini-outil de diagnostic réseau pour le projet BTS CIEL."""
 
 ADRESSE_IP = "192.168.10.20"
+<<<<<<< HEAD
+MASQUE = "255.255.255.0" # TODO : remplace None par "255.255.255.0"
+PASSERELLE = "192.168.10.1"
+=======
 MASQUE = None  # TODO : remplace None par "255.255.255.0"
+>>>>>>> origin/main
 
 
 def afficher_config():
     print("Adresse IP :", ADRESSE_IP)
     print("Masque     :", MASQUE)
+<<<<<<< HEAD
+    print("Passerelle :", PASSERELLE)
+=======
+>>>>>>> origin/main
 
 
 if __name__ == "__main__":
